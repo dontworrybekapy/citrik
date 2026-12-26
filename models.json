@@ -1,3 +1,23 @@
 {
-  "models": []
+  "models": [
+    {
+      "id": "mini-1.0",
+      "name": "Цитрик mini 1.0 (с GitHub)",
+      "version": "1.0",
+      "desc": "проверка скачивания",
+      "size_mb": 33,
+      "files": {
+        "citrik-weights.npz": {
+          "url": "https://github.com/dontworrybekapy/citrik/releases/download/mini-1.0/citrik-weights.npz",
+          "size": 30395935,
+          "sha256": "87f67cba088eaa152fa13a31d86bfe312e6a59418784d217c22331ed7a049cce"
+        },
+        "tokenizer.json": {
+          "url": "https://github.com/dontworrybekapy/citrik/releases/download/mini-1.0/tokenizer.json",
+          "size": 2530681,
+          "sha256": "f79c9938ec3121e11ed13d744c2b0941d81f28c7796aa24fea253885db3861a6"
+        }
+      }
+    }
+  ]
 }
